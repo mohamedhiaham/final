@@ -197,8 +197,8 @@ try { localStorage.removeItem('thenewnurse-db'); } catch (error) { /* ignore */ 
 // Change the password from Admin > Account settings immediately after first login.
 // Production: remove this constant and create the administrator from a server-side secret.
 const BOOTSTRAP_ADMIN = {
-  username: 'tnn.admin',
-  password: 'Tnn!Admin#2026$ChangeMe'
+  username: 'mohamed',
+  password: '26102002'
 };
 
 const PRICES = { n_cannula: 150, n_iv: 200, n_urine: 180, n_other: 250 };
